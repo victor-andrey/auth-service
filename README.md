@@ -80,4 +80,4 @@ Campos:
 
 ## Autor
 
-Victor Andrey e equipe
+Victor Andrey
